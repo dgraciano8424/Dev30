@@ -1,0 +1,10 @@
+[submodule "dev30-repos/Parsity-Coding-Challenge-repo"]
+	path = dev30-repos/Parsity-Coding-Challenge-repo
+	url = git@github.com:dgraciano8424/dev30.git
+[submodule "dev30-repos/code-challenge"]
+	path = dev30-repos/code-challenge
+	url = https://github.com/dgraciano8424/mac-coursework-archive.git
+	branch = code-challenge
+[submodule "dev30-repos/code-challenge-repo"]
+	path = dev30-repos/code-challenge-repo
+	url = git@github.com:dgraciano8424/code-challenge-submission.git
